@@ -1,3 +1,10 @@
+etbe-base (0.17) forky; urgency=medium
+
+  * More detail in zswapstats.
+  * Don't depend on ethstats
+
+ -- Russell Coker <russell@coker.com.au>  Fri, 30 Oct 2026 17:54:23 +1100
+
 etbe-base (0.16) trixie; urgency=medium
 
   * Depend on btrfs-compsize

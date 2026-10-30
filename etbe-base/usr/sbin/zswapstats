@@ -17,3 +17,16 @@ echo -n "$COMP compression ratio: "
 echo "scale=2; $PAGES * $PAGESIZE / $POOL" | bc
 echo -n "RAM%: "
 echo "100 * $POOL / $RAM" | bc
+echo -n "Pool: "
+POOLK=$(echo $POOL/1024 | bc)
+if [ "$POOLK" -lt 10240 ]; then
+  echo "${POOLK}K"
+  exit 0
+fi
+POOLM=$(echo $POOLK/1024 | bc)
+if [ "$POOLM" -lt 10240 ]; then
+  echo "${POOLM}M"
+  exit 0
+fi
+POOLG=$(echo $POOLM/1024 | bc)
+echo "${POOLG}G"
