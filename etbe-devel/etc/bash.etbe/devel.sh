@@ -1,3 +1,31 @@
-alias build-source="wrap-build dpkg-buildpackage -j$(nproc) --changes-option=-S"
-alias dpkg-buildpackage='wrap-build dpkg-buildpackage -j$(nproc)'
-alias gbp-build-source="wrap-build gbp buildpackage -j$(nproc) --changes-option=-S --git-ignore-new"
+dpkg-buildpackage() {
+  J="-j$(nproc)"
+
+  while getopts ":j" opt; do
+    case "$opt" in
+      j) unset J ;;
+    esac
+  done
+
+  wrap-build dpkg-buildpackage $J "$@"
+  unset J
+  kitty-notify build of $(pwd) finished
+}
+
+build-source() {
+  dpkg-buildpackage --changes-option=-S "$@"
+}
+
+gbp-build-source() {
+  J="-j$(nproc)"
+
+  while getopts ":j" opt; do
+    case "$opt" in
+      j) unset J ;;
+    esac
+  done
+
+  wrap-build gbp buildpackage $J "$@"
+  unset J
+  kitty-notify build of $(pwd) finished
+}

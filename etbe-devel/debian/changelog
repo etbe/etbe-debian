@@ -1,3 +1,9 @@
+etbe-devel (0.5.2) trixie; urgency=medium
+
+  * changed aliases to functions to support -j and correct kitty notifications
+
+ -- Russell Coker <russell@coker.com.au>  Fri, 04 Dec 2026 00:52:30 +1100
+
 etbe-devel (0.5.1) trixie; urgency=medium
 
   * debhelper-compat version 14
