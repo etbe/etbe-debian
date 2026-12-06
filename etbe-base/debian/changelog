@@ -1,3 +1,12 @@
+etbe-base (0.18) forky; urgency=medium
+
+  * Depend on less
+  * Changed username in prompt to cyan
+  * Have default ssh client config not allow HostKeyAlgorithms webauthn-sk-*
+    and ssh-mldsa44-*
+
+ -- Russell Coker <russell@coker.com.au>  Sun, 06 Dec 2026 23:54:44 +1100
+
 etbe-base (0.17) forky; urgency=medium
 
   * More detail in zswapstats.
