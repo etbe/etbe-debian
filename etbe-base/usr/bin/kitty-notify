@@ -1,0 +1,2 @@
+#!/bin/bash
+printf "\x1b]99;;$*\x1b\\"

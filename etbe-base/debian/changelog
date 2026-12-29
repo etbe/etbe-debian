@@ -1,3 +1,10 @@
+etbe-base (1.0) forky; urgency=medium
+
+  * Change colors for shell prompt
+  * Added kitty-notify script
+
+ -- Russell Coker <russell@coker.com.au>  Tue, 29 Dec 2026 23:56:53 +1100
+
 etbe-base (0.18) forky; urgency=medium
 
   * Depend on less
